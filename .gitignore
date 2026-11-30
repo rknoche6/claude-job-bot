@@ -1,0 +1,8 @@
+.DS_Store
+.venv/
+__pycache__/
+scratch/
+automation/logs/
+automation/ntfy_topic
+automation/profile.local.md
+automation/cloud/*.local.md

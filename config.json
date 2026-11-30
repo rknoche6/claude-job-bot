@@ -1,0 +1,18 @@
+{
+ "candidate": {
+  "name": "Alex Example",
+  "resume_filename": "Alex_Example_Resume.pdf"
+ },
+ "resume": {
+  "where_default": "EU citizen, no sponsorship needed"
+ },
+ "search": {
+  "title_ok": "(software|backend|back-end|machine learning|\\bml\\b|\\bai\\b|llm|data (platform|engineer|infrastructure)|platform|full.?stack|fullstack|founding|infrastructure|applied|forward deployed|member of technical|engineer|entwickler|developer)",
+  "title_no": "(staff|principal|lead|director|manager|head of|intern|junior|new grad|graduate|phd|frontend|front-end|ios|android|mobile|security|\\bsre\\b|reliability|\\bqa\\b|test|sales|designer|design engineer|product manager|recruit|research scientist|scientist|hardware|electrical|mechanical|firmware|embedded|solutions|support|success|marketing|account|finance|legal|people|operations|analyst|architect|vp\\b|chief|fellow|apprentice|working student|werkstudent|praktik|sap\\b|salesforce|\\.net|php|wordpress|network|system engineer|systems engineer|administrator|consultant|freelance|contract|tutor|annotat)",
+  "loc_ok": "(berlin|germany|deutschland|remote|emea|europe|\\beu\\b|anywhere|worldwide|global)",
+  "feeds": ["arbeitnow", "himalayas", "jobicy", "remoteok", "remotive", "workingnomads", "hn"],
+  "himalayas_queries": ["backend engineer", "software engineer", "machine learning engineer", "ai engineer", "data engineer", "full stack engineer", "python"],
+  "himalayas_countries": ["Germany"],
+  "jobicy_geos": ["germany", "europe", "emea", "anywhere"]
+ }
+}
